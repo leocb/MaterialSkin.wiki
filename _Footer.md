@@ -1,1 +1,0 @@
-hi there I use Arabic language and can not make the drawer open towards the left instead of opening towards the right 
